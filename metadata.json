@@ -1,0 +1,6 @@
+{
+  "name": "Syllabus Database & Test Generator",
+  "description": "Upload school syllabi (PDF), extract topics with learning outcomes, and automatically generate exams and worksheets for Nursery to Class 8.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
